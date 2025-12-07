@@ -63,7 +63,7 @@
       "Bash(ssh:*)",
       "Bash(terraform:*)",
       "Bash(ansible-playbook:*)",
-      "Bash(aws:*)",
+      "Bash(aws:*)"
     ]
   },
   "model": "opus"
